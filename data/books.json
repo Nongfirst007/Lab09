@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "bookNo": 1,
+      "bookName": "อ่านแล้วรวย"
+    },
+    {
+      "bookNo": 2,
+      "bookName": "อ่านแล้วจน"
+    },
+    {
+      "bookNo": 3,
+      "bookName": "ฆวย ฆอระฆัง"
+    }
+  ]
+}

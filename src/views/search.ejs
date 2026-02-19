@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Result</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Search Result</h1>
+
+    <% if (books.length === 0) { %>
+      <p>No matching books found.</p>
+    <% } %>
+
+    <% books.forEach(book => { %>
+      <div class="card">
+        <strong><%= book.bookNo %></strong> - <%= book.bookName %>
+      </div>
+    <% }) %>
+
+    <br>
+    <a href="/books">⬅ Back</a>
+  </div>
+</body>
+</html>

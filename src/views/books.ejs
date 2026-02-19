@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>All Books</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>All Books</h1>
+
+        <% if (books.length===0) { %>
+            <p class="empty">No books yet.</p>
+            <% } %>
+
+                <% books.forEach(book=> { %>
+                    <div class="card">
+                        <strong>#<%= book.bookNo %></strong> — <%= book.bookName %>
+
+                            <form action="/books/delete/<%= book.bookNo %>" method="post" style="display:inline;">
+                                <button type="submit" class="delete-btn">Delete</button>
+                            </form>
+                    </div>
+                    <% }) %>
+
+                        <h2>Add Book</h2>
+
+                        <form action="/books" method="post">
+                            <input name="bookName" placeholder="Book Name" required>
+                            <button type="submit">Add</button>
+                        </form>
+
+                        <br>
+                        <a href="/">⬅ Back Home</a>
+    </div>
+</body>
+
+</html>
